@@ -1,2 +1,2 @@
 # FNF-Stage-Scripts-Recreations
-all Recreations script stages credit if you use
+All script stages recreations that I made, credit if you use.

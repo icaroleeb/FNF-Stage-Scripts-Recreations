@@ -1,0 +1,10 @@
+{
+	"directory": "",
+	"defaultZoom": 0.8,
+	"isPixelStage": false,
+	"ratingSkin": ["ui/doki-be/", ""],
+
+	"boyfriend": [770, 100],
+	"girlfriend": [320, 130],
+	"opponent": [150, 100]
+}
