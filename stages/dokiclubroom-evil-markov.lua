@@ -71,6 +71,7 @@ floatshit = 0
 
 function onUpdatePost(elapsed)
     floatshit = floatshit + 0.007 / timeMultiplier()
+    
     setProperty("fancyclouds.alpha", getProperty("fancyclouds.alpha") + math.sin(floatshit) / timeMultiplier() / 5)
     setProperty("clubroomdark.alpha", getProperty("clubroomdark.alpha") + math.sin(floatshit) / timeMultiplier() / 5)
     setProperty("windowlight.alpha", getProperty("windowlight.alpha") + math.sin(floatshit) / timeMultiplier() / 5)
